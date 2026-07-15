@@ -15,11 +15,16 @@ The Bpod Arduino Panel is a Bpod expansion module powered by an Arduino Due. Equ
 - 44 digital input/output ports + 14 analogue ports (12 in, 2 out)
 - Configurable logic levels (5V/3.3V)
 - One 3.5mm audio output drives up to consumer line level (-10 dBV / 0.316 Vrms).
-- 3U rack mountable panel
+- 3U rack-mountable panel
 
 ## 🌐 View Online (eCAD)
 
 View the complete electronic design project online via [Altium 365 Viewer](https://sainsburywellcomecentre.github.io/fablabs-documentation/#Bpod-Arduino-Panel)
+
+## Build your own
+
+Check out the **[latest release](https://github.com/SainsburyWellcomeCentre/Bpod-Arduino-Panel/releases/latest)** for production Gerbers, BOM, and assembly drawings to build your own Bpod Panel.
+
 
 ## 🚀 Getting Started
 
@@ -112,8 +117,8 @@ Under the following terms:
 
 ## 📧 Contact
 
-- **Author**: [@DCisHurt](https://github.com/DCisHurt)
-- **Email**: [yuhsuan.chen@ucl.ac.uk](mailto:yuhsuan.chen@ucl.ac.uk)
+- **Author**: [Sainsbury Wellcome Centre FabLabs](https://www.sainsburywellcome.org/content/fablab)
+- **Email**: [swc.fablabs@ucl.ac.uk](mailto:swc.fablabs@ucl.ac.uk)
 - **Website**: [FabLabs](https://sainsburywellcomecentre.github.io/fablabs-documentation/#Bpod-Arduino-Panel)
 
 
